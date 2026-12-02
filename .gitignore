@@ -1,0 +1,46 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+/packages/
+
+# Node
+node_modules/
+
+# Local configuration and secrets - never commit these
+.env
+.env.local
+.env.*.local
+!packaging/.env.example
+packaging/deploy-landing.env
+!web/.env.example
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+*.pem
+*.key
+*.pfx
+
+# Certificates for a local https dev server
+web/certs/
+
+# Editors and OS
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.user
+*.sln.DotSettings.user
+.DS_Store
+
+# Which pages the last publish notified IndexNow about (packaging/indexnow.mjs); it is per
+# deployment, not per checkout, and it is what makes the next ping a diff
+packaging/.indexnow-state.json
+
+# Logs and tool caches
+logs/
+*.log
+.zvec-grep/
+_ReSharper.Caches/
+riderModule.iml
